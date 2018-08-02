@@ -1,3 +1,7 @@
 Welcome to the https://github.com/Cristie/vso-agent[vso-agent] Wiki.
 
 https://cristie.github.io/vso-agent/[404 File not found]
+
+https://technet.microsoft.com/en-us?f=255&MSPPError=-2147217396[Microsoft TechNet]
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
